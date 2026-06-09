@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NERO | Café de Especialidad</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#1f1a17;
+color:#f5f0e8;
+line-height:1.6;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('banner.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero h1{
+font-family:'Cormorant Garamond',serif;
+font-size:7rem;
+letter-spacing:8px;
+font-weight:700;
+}
+
+.linea{
+width:140px;
+height:1px;
+background:#d7c7ae;
+margin:15px auto;
+}
+
+.hero h2{
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+font-weight:400;
+letter-spacing:4px;
+}
+
+.hero p{
+margin-top:20px;
+font-size:1.1rem;
+color:#ddd;
+}
+
+.buttons{
+margin-top:35px;
+display:flex;
+gap:15px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.btn{
+background:#f5f0e8;
+color:#1f1a17;
+text-decoration:none;
+padding:14px 28px;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+.section{
+padding:90px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+font-family:'Cormorant Garamond',serif;
+font-size:3.2rem;
+text-align:center;
+margin-bottom:20px;
+}
+
+.subtitle{
+text-align:center;
+max-width:700px;
+margin:auto;
+color:#c8c0b7;
+margin-bottom:50px;
+}
+
+.buscador{
+max-width:600px;
+margin:0 auto 50px;
+}
+
+.buscador input{
+width:100%;
+padding:18px;
+border:none;
+border-radius:15px;
+font-size:16px;
+background:#f5f0e8;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#f5f0e8;
+color:#222;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.card h3{
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+margin-bottom:20px;
+color:#5b4636;
+}
+
+.item{
+padding:12px 0;
+border-bottom:1px solid #ddd;
+}
+
+.item strong{
+display:block;
+}
+
+.item small{
+color:#666;
+}
+
+.info{
+background:#2a241f;
+text-align:center;
+padding:80px 20px;
+}
+
+footer{
+background:#111;
+text-align:center;
+padding:30px;
+color:#aaa;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.hero h2{
+font-size:1.3rem;
+}
+
+.section-title{
+font-size:2.5rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>NERO</h1>
+
+<div class="linea"></div>
+
+<h2>CAFÉ DE ESPECIALIDAD</h2>
+
+<p>
+Especialidad, brunch y pastelería artesanal
+</p>
+
+<div class="buttons">
+
+<a href="#menu" class="btn">
+Ver Menú
+</a>
+
+<a href="https://www.instagram.com/nerocafedeespecialidad/" target="_blank" class="btn">
+Instagram
+</a>
+
+<a href="https://www.google.com/maps/place/Nero+Café+de+especialidad/" target="_blank" class="btn">
+Cómo llegar
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="menu">
+
+<h2 class="section-title">
+Menú
+</h2>
+
+<p class="subtitle">
+Desayunos, brunch, cafetería de especialidad y pastelería artesanal.
+</p>
+
+<div class="buscador">
+
+<input
+type="text"
+id="buscador"
+placeholder="Buscar en la carta..."
+>
+
+</div>
+
+<div class="menu-grid">
+
+<div class="card">
+
+<h3>Desayunos y Meriendas</h3>
+
+<div class="item"><strong>Croissant</strong></div>
+<div class="item"><strong>Croissant Relleno</strong></div>
+<div class="item"><strong>Medialuna</strong></div>
+<div class="item"><strong>Medialuna Rellena</strong></div>
+<div class="item"><strong>Roll de Canela</strong></div>
+<div class="item"><strong>Pain au Chocolat</strong></div>
+<div class="item"><strong>Alfajores</strong></div>
+<div class="item"><strong>Budines</strong></div>
+<div class="item"><strong>Danesa</strong></div>
+
+</div>
+
+<div class="card">
+
+<h3>Tostadas Gourmet</h3>
+
+<div class="item">
+<strong>Tostadas</strong>
+<small>Con mermelada y queso crema</small>
+</div>
+
+<div class="item">
+<strong>Tostada Ibérica</strong>
+<small>Queso crema, jamón crudo, rúcula y tomates cherry</small>
+</div>
+
+<div class="item">
+<strong>Tostada de Hongos</strong>
+<small>Hongos, ciboulette y nueces</small>
+</div>
+
+<div class="item">
+<strong>Avocado Toast</strong>
+<small>Palta, tomates cherry y huevo</small>
+</div>
+
+<div class="item">
+<strong>Tostada NERO</strong>
+<small>Jamón natural, queso danbo, tomates cherry y huevo</small>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="info">
+
+<h2 class="section-title">
+Horarios
+</h2>
+
+<p>
+Lunes a Viernes<br>
+07:30 a 12:00 hs<br>
+16:00 a 20:00 hs
+</p>
+
+<br>
+
+<p>
+Sábados y Domingos<br>
+09:00 a 12:30 hs<br>
+16:00 a 20:00 hs
+</p>
+
+</section>
+
+<footer>
+
+NERO Café de Especialidad
+
+</footer>
+
+<script>
+
+const buscador = document.getElementById("buscador");
+
+buscador.addEventListener("keyup", function(){
+
+let texto = buscador.value.toLowerCase();
+
+document.querySelectorAll(".card").forEach(card=>{
+
+if(card.textContent.toLowerCase().includes(texto)){
+card.style.display="block";
+}else{
+card.style.display="none";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
